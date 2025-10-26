@@ -48,8 +48,8 @@
 
 ```bash
 # Clonar el repositorio
-git clone <repository-url>
-cd biblioteca-project
+git clone https://github.com/NadirTomas/biblioteca-api-rest.git
+cd biblioteca-api-rest
 
 # Ejecutar el script de despliegue
 ./deploy.sh
